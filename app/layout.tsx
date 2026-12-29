@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SITE_URL, siteUrl } from "@/app/seo";
 import "./globals.css";
 import Script from "next/script";
+import WhatsAppButton from "@/components/layout/WhatsAppButton";
 
 export const metadata: Metadata = {
   metadataBase: siteUrl,
@@ -194,6 +195,7 @@ export default function RootLayout({
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
         {children}
+        <WhatsAppButton />
 
         {/* Google Analytics */}
         <Script

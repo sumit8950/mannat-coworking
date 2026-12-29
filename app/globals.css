@@ -23,3 +23,78 @@ body {
 * {
   min-width: 0;
 }
+
+.whatsapp-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 50;
+  display: grid;
+  width: 68px;
+  height: 68px;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid #0f4c45;
+  outline-offset: 5px;
+}
+
+.whatsapp-float__pulse {
+  position: absolute;
+  inset: -25px;
+  border-radius: 50%;
+  background: rgb(37 211 102 / 18%);
+  animation: whatsapp-pulse 2s ease-out infinite;
+}
+
+.whatsapp-float__button {
+  position: relative;
+  display: grid;
+  width: 68px;
+  height: 68px;
+  place-items: center;
+  border-radius: 50%;
+  background: #25d366;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 18%);
+  transition: transform 180ms ease;
+}
+
+.whatsapp-float:hover .whatsapp-float__button {
+  transform: scale(1.08);
+}
+
+.whatsapp-float__icon {
+  filter: brightness(0) invert(1);
+}
+
+@keyframes whatsapp-pulse {
+  0% {
+    opacity: 0.85;
+    transform: scale(0.72);
+  }
+
+  70%,
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float__pulse {
+    animation: none;
+  }
+
+  .whatsapp-float__button {
+    transition: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .whatsapp-float {
+    right: 18px;
+    bottom: 18px;
+  }
+}
