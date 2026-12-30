@@ -1,5 +1,4 @@
 import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
 import Hero from "@/components/sections/Hero/hero";
 import HomeAbout from "@/components/sections/about/HomeAbout";
 import WorkspaceOptions from "@/components/sections/workspace/WorkspaceOptions";
@@ -24,7 +23,6 @@ export default function Home() {
       <WorkspaceOptions />
       <HomeAmenities />
       <WhoIsMannatFor />
-      <Footer />
     </>
   );
 }

@@ -47,6 +47,16 @@ export default function Footer() {
       className="mt-auto border-t border-[#ce9f31] bg-[#F8F6F1] text-[#032521]"
       aria-label="Mannat Coworking footer"
     >
+      <div className="mx-auto max-w-7xl px-6 pt-8 sm:px-10 xl:px-12">
+        <iframe
+          src="https://www.google.com/maps?q=S1%2C%20Second%20Floor%2C%20Atlas%20Rd%2C%20Parshuram%20Chowk%2C%20Sonipat%2C%20Haryana%20131001&output=embed"
+          title="Mannat Coworking location on Google Maps"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          className="h-[270px] w-full rounded-md border-0 sm:h-[320px] lg:h-[360px]"
+        />
+      </div>
+
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-12 sm:grid-cols-2 sm:px-10 sm:py-14 xl:grid-cols-[1.6fr_repeat(4,1fr)] xl:gap-8 xl:px-12">
 
         {/* BRAND */}

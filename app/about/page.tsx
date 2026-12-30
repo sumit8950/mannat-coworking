@@ -1,5 +1,4 @@
 import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
 import About from "@/components/sections/about/About";
 import type { Metadata } from "next";
 import { createPageMetadata } from "@/app/seo";
@@ -17,7 +16,6 @@ export default function AboutPage() {
     <>
       <Navbar />
       <About />
-      <Footer />
     </>
   );
 }

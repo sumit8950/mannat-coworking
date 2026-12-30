@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import GalleryPage from "@/components/sections/gallery/GalleryPage";
 import { createPageMetadata } from "@/app/seo";
@@ -16,7 +15,6 @@ export default function GalleryRoute() {
     <>
       <Navbar />
       <GalleryPage />
-      <Footer />
     </>
   );
 }

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import { createPageMetadata } from "@/app/seo";
 
@@ -27,7 +26,6 @@ export default function TermsAndConditionsPage() {
           </div>
         </article>
       </main>
-      <Footer />
     </>
   );
 }
