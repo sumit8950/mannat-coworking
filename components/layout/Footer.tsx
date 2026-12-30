@@ -41,6 +41,10 @@ const socialLinks = [
 const linkClassName =
   "inline-flex min-h-11 break-words items-center text-sm text-[#0F4C45]/70 transition-colors duration-200 hover:text-[#C8A96A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C8A96A] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F8F6F1]";
 
+const mapLocation =
+  "Mannat Coworking, S1, Second Floor, Atlas Road, Parshuram Chowk, Sonipat, Haryana 131001";
+const mapLocationQuery = encodeURIComponent(mapLocation);
+
 export default function Footer() {
   return (
     <footer
@@ -48,13 +52,22 @@ export default function Footer() {
       aria-label="Mannat Coworking footer"
     >
       <div className="mx-auto max-w-7xl px-6 pt-8 sm:px-10 xl:px-12">
-        <iframe
-          src="https://www.google.com/maps?q=S1%2C%20Second%20Floor%2C%20Atlas%20Rd%2C%20Parshuram%20Chowk%2C%20Sonipat%2C%20Haryana%20131001&output=embed"
-          title="Mannat Coworking location on Google Maps"
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-          className="h-[270px] w-full rounded-md border-0 sm:h-[320px] lg:h-[360px]"
-        />
+        <div className="relative">
+          <iframe
+            src={`https://www.google.com/maps?q=${mapLocationQuery}&output=embed`}
+            title="Mannat Coworking location on Google Maps"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="h-[270px] w-full rounded-md border-0 sm:h-[320px] lg:h-[360px]"
+          />
+          <a
+            href={`https://www.google.com/maps/search/?api=1&query=${mapLocationQuery}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Mannat Coworking location in Google Maps"
+            className="absolute inset-0 z-10"
+          />
+        </div>
       </div>
 
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-12 sm:grid-cols-2 sm:px-10 sm:py-14 xl:grid-cols-[1.6fr_repeat(4,1fr)] xl:gap-8 xl:px-12">
